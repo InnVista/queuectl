@@ -1,0 +1,25 @@
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence" version="3.0">
+	<persistence-unit name="queuectlPU">
+		<class>com.queuectl.db.JobEntity</class>
+		<properties>
+			<property name="jakarta.persistence.jdbc.url"
+				value="jdbc:h2:./queuectl_db" />
+			<property name="jakarta.persistence.jdbc.driver"
+				value="org.h2.Driver" />
+			<property name="jakarta.persistence.jdbc.user" value="sa" />
+			<property name="jakarta.persistence.jdbc.password" value="" />
+			<property name="hibernate.hbm2ddl.auto" value="update" />
+			<property name="hibernate.show_sql" value="false" />
+			<property name="hibernate.format_sql" value="true" />
+			<property name="hibernate.show_sql" value="false" />
+			<property name="hibernate.format_sql" value="false" />
+			<property name="hibernate.use_sql_comments" value="false" />
+			<property name="hibernate.type" value="warn" />
+			<property name="hibernate.generate_statistics" value="false" />
+			<property name="org.hibernate.SQL" value="warn" />
+			<property name="hibernate.connection.isolation" value="2" />
+			<property name="hibernate.connection.autocommit" value="false" />
+
+		</properties>
+	</persistence-unit>
+</persistence>
